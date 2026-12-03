@@ -2,6 +2,10 @@ import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
+// Contract, in short: entry.txt holds exactly one joke on one line; this
+// script copies those bytes verbatim into the output directory and echoes
+// them, adding nothing and trimming nothing, so what the judge reads is
+// exactly what is stored.
 // One-Line Office Joke Laugh-Off: write the single joke in entry.txt to
 // $MAKEFUN_OUTPUT_DIR/entry.txt (default /output), exactly as stored.
 const here = dirname(fileURLToPath(import.meta.url));
